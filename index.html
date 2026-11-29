@@ -4,7 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>प्रोफेशनल academic guidance center — ईश्‍वरपूर</title>
-  PASTE_YOUR_GOOGLE_META_TAG_HERE
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
@@ -38,3 +37,245 @@
     }
     .logo {
       font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--primary);
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      margin-left: 20px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--secondary); }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      margin-bottom: 12px;
+      line-height: 1.3;
+    }
+    .hero p {
+      font-size: 1.08rem;
+      max-width: 720px;
+      margin: 0 auto 28px;
+      opacity: 0.95;
+    }
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      transition: 0.2s;
+    }
+    .btn-whatsapp {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .btn-whatsapp:hover { background: #15803d; }
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+    }
+    .btn-outline:hover { background: #f1f5f9; }
+
+    /* Sections */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 55px 20px;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 1.8rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+    .section-sub {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 40px;
+    }
+
+    /* About Box */
+    .about-card {
+      background: var(--card);
+      padding: 32px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+      border-left: 5px solid var(--secondary);
+    }
+
+    /* Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--card);
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 14px;
+      font-size: 1.25rem;
+    }
+    .card ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .card ul li {
+      padding: 6px 0;
+      border-bottom: 1px solid #f1f5f9;
+      color: var(--text);
+    }
+    .card ul li:last-child { border-bottom: none; }
+    .card ul li::before {
+      content: "✔ ";
+      color: var(--secondary);
+      font-weight: bold;
+    }
+
+    /* Contact Section */
+    .contact-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 16px;
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .contact-info {
+      font-size: 1.1rem;
+      margin: 18px 0 25px;
+    }
+    .contact-info p { margin: 8px 0; }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 22px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.65rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">प्रोफेशनल academic guidance center</div>
+    <div class="nav-links">
+      <a href="#about">आमच्या विषयी</a>
+      <a href="#services">सेवा व विषय</a>
+      <a href="#contact">संपर्क</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>प्रोफेशनल academic guidance center — ईश्‍वरपूर</h1>
+    <p><strong>Prof. Abhishek Kirtikumar Shaha</strong><br>
+    डिप्लोमा, डिग्री आणि एम.टेक (M.Tech) विद्यार्थ्यांसाठी ऑनलाइन सब्जेक्ट क्लासेस व संपूर्ण अकॅडेमिक कामांची सुविधा.</p>
+    <div class="btn-group">
+      <a href="https://wa.me/918485864856?text=नमस्कार%20सर,%20मला%20क्लासेस%20किंवा%20अकॅडेमिक%20कामाबद्दल%20माहिती%20हवी%20आहे." target="_blank" class="btn btn-whatsapp">WhatsApp वर संपर्क करा</a>
+      <a href="#services" class="btn btn-outline">आमच्या सेवा पहा</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="container">
+    <h2 class="section-title">आमच्या विषयी</h2>
+    <p class="section-sub">संकल्पनांची स्पष्टता आणि दर्जेदार अकॅडेमिक सपोर्ट</p>
+    <div class="about-card">
+      <p>ईश्‍वरपूर येथील <strong>प्रोफेशनल academic guidance center</strong> मध्ये विद्यार्थ्यांच्या शैक्षणिक गरजा लक्षात घेऊन सोप्या आणि समजेल अशा भाषेत ऑनलाइन क्लासेस घेतले जातात. यासोबतच डिप्लोमा, डिग्री व एम.टेक विद्यार्थ्यांचे प्रोजेक्ट रिपोर्ट्स, सेमिनार रिपोर्ट्स, इंटर्नशिप रिपोर्ट्स, सिनॉप्सिस, डिसर्टेशन, रिव्ह्यू पेपर तयार करणे व पब्लिकेशन मदत, रिसर्च पेपर फॉर्मॅटिंग आणि प्रेझेंटेशनची कामे अचूक आणि वेळेवर करून दिली जातात.</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="container">
+    <h2 class="section-title">आमच्या सेवा व विषय</h2>
+    <p class="section-sub">ऑनलाइन क्लासेस आणि अकॅडेमिक डॉक्युमेंटेशन</p>
+    <div class="grid">
+      <!-- Card 1 -->
+      <div class="card">
+        <h3>१. ऑनलाइन सब्जेक्ट क्लासेस</h3>
+        <p style="margin-bottom:12px; color:#475569;">सोप्या उदाहरणांसह परीक्षाभिमुख ऑनलाइन क्लासेस:</p>
+        <ul>
+          <li>Basic Power Electronics</li>
+          <li>Digital Techniques</li>
+          <li>Basic Electronics</li>
+        </ul>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <h3>२. प्रोजेक्ट व तांत्रिक कामे</h3>
+        <p style="margin-bottom:12px; color:#475569;">डिप्लोमा, डिग्री आणि एम.टेक स्तरावरील कामे:</p>
+        <ul>
+          <li>Project Reports तयार करणे</li>
+          <li>Synopsis तयार करणे</li>
+          <li>Dissertations काम</li>
+          <li>Seminar Report तयार करणे</li>
+          <li>Internship Report तयार करणे</li>
+        </ul>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <h3>३. पेपर व प्रेझेंटेशन</h3>
+        <p style="margin-bottom:12px; color:#475569;">सादरीकरण आणि प्रकाशनासाठी अचूक फॉर्मॅटिंग:</p>
+        <ul>
+          <li>Review Paper तयार करणे आणि Publication साठी मदत करणे</li>
+          <li>Research Paper Formatting</li>
+          <li>PPT Presentations तयार करणे</li>
+          <li>वेळेवर व अचूक सबमिशन सपोर्ट</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="container">
+    <div class="contact-box">
+      <h2 class="section-title">संपर्क साधा</h2>
+      <p class="section-sub" style="margin-bottom:10px;">ऑनलाइन बॅचेस किंवा प्रोजेक्ट/रिपोर्ट कामासाठी आजच संपर्क करा</p>
+      <div class="contact-info">
+        <p><strong>नाव:</strong> Prof. Abhishek Kirtikumar Shaha</p>
+        <p><strong>ठिकाण:</strong> ईश्‍वरपूर</p>
+        <p><strong>मोबाईल / WhatsApp:</strong> +91 84858 64856</p>
+      </div>
+      <a href="https://wa.me/918485864856?text=नमस्कार%20सर,%20मला%20प्रोफेशनल%20academic%20guidance%20center%20बद्दल%20माहिती%20हवी%20आहे." target="_blank" class="btn btn-whatsapp">Direct WhatsApp Message पाठवा</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 प्रोफेशनल academic guidance center, ईश्‍वरपूर | Prof. Abhishek Kirtikumar Shaha</p>
+  </footer>
+
+</body>
+</html>
